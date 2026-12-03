@@ -10,7 +10,7 @@ Tujuan: traffic organik (Google) ke Tes Kesiapan Finansial, jadi leads untuk Adr
 - [x] Build, cek tampilan di HP, push
 - [ ] Google Search Console: Adrian daftarkan properti, gw pasang file verifikasi, kirim sitemap
 - [ ] Post di Blogspot dijadikan draft, sisakan satu post "Blog pindah ke ..."
-- [ ] Tugas terjadwal mingguan: riset kata kunci, 2 draf artikel sebagai pull request
+- [x] Tugas terjadwal mingguan (Senin 14:13 WIB): riset kata kunci, 2 draf artikel sebagai pull request
 
 ## Review
 (diisi setelah selesai)
