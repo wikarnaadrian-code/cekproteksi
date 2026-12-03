@@ -15,6 +15,11 @@
 - Klaim sosial ("banyak yang kaget") jangan dipakai sebelum benar-benar terjadi.
 - Angka dan aturan (OJK, BPJS, statistik) harus dicek ke sumber terbaru sebelum ditulis, sebut sumbernya di artikel.
 
+## Akun pribadi Adrian (IG, Threads)
+- Tema besarnya: "know your priority, know your purpose". Isinya refleksi pribadi, cerita, dan pertanyaan, bukan materi edukasi atau infografis yang mengajari.
+- Link ke tes hanya sesekali (sekitar 1 dari 4 post), dan muncul sebagai alat bantu refleksi, bukan ajakan jualan.
+- Jangan mengarang pengalaman pribadi Adrian. Pakai bahan dari dia, atau tandai jelas sebagai draf yang perlu dia sesuaikan.
+
 ## Alur artikel mingguan
 - Draf dikirim sebagai pull request, bukan langsung ke main. Adrian yang merge.
 - Satu artikel = satu pertanyaan yang benar-benar dicari orang. Judul menjawab pertanyaan itu.
