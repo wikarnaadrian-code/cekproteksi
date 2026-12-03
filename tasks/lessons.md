@@ -20,5 +20,9 @@
 - Satu artikel = satu pertanyaan yang benar-benar dicari orang. Judul menjawab pertanyaan itu.
 - Setiap artikel diakhiri kotak ajakan ke tes (otomatis). Tambah `[[cta]]` di tengah kalau artikelnya panjang.
 
+## Catatan migrasi
+- Gambar 9 artikel lama masih di-host Blogger (blogger.googleusercontent.com). Blog Blogspot jangan dihapus, cukup post-nya dijadikan draft.
+- Nama produk dan "Prudential" di 5 artikel lama sudah diganti istilah umum saat migrasi.
+
 ## Pelajaran dari koreksi
 - (kosong, isi setiap kali Adrian mengoreksi)

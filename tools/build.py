@@ -87,6 +87,7 @@ article p,article li{font-size:17px}
 article table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0;display:block;overflow-x:auto}
 article th,article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 article th{background:var(--soft)}
+article img{max-width:100%;height:auto;border-radius:14px;display:block;margin:16px 0}
 blockquote{margin:16px 0;padding:10px 16px;border-left:3px solid var(--a);background:var(--card);border-radius:4px 12px 12px 4px}
 .cta{background:var(--card);border:1.5px solid var(--edge);box-shadow:0 4px 0 var(--edge);border-radius:20px;padding:18px;margin:28px 0}
 .cta b{font:700 20px/1.25 Fraunces,Georgia,serif;display:block;margin-bottom:6px}
@@ -133,6 +134,10 @@ def render_article(a):
     md = markdown.Markdown(extensions=['tables', 'sane_lists'])
     parts = a['body'].split('\n[[cta]]\n')
     body = cta().join(md.reset().convert(p) for p in parts)
+    if len(parts) == 1:  # tanpa [[cta]]: sisipkan otomatis sebelum subjudul ke-3 kalau artikelnya panjang
+        hs = [m.start() for m in re.finditer(r'<h2[ >]', body)]
+        if len(hs) >= 5:
+            body = body[:hs[2]] + cta() + body[hs[2]:]
     canon = f"{SITE}/artikel/{a['slug']}/"
     ld = {
         '@context': 'https://schema.org', '@type': 'Article', 'headline': a['title'],
