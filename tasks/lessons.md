@@ -25,4 +25,4 @@
 - Nama produk dan "Prudential" di 5 artikel lama sudah diganti istilah umum saat migrasi.
 
 ## Pelajaran dari koreksi
-- (kosong, isi setiap kali Adrian mengoreksi)
+- 2026-12-03: Teks ajakan jangan pakai dalih ("minta tolong cobain, kasih masukan", gaya survei). Selalu terang-terangan: Adrian agen asuransi, tesnya gratis, tanpa kewajiban. Pesan pribadi hanya untuk orang dengan pemicu nyata (menikah, punya anak, ganti kerja, pernah tanya asuransi), bukan sebar massal.
