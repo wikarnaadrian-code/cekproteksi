@@ -1437,7 +1437,7 @@ details .ph,
 /* Nomor versi yang tampil kecil di bawah halaman depan.
    Format: v2.XXX · tanggal. Angka 2 = versi yang sudah tersambung ke Google Sheet,
    XXX = iterasi ke berapa sejak awal. Naikkan setiap kali upload versi baru. */
-const VER = 'v2.129 · 17 Nov 2026';
+const VER = 'v2.130 · 3 Des 2026';
 
 /* Alamat Google Apps Script (berakhiran /exec), penerima data "Minta dihubungi"
    dan hitungan anonim. Kalau dikosongkan (''), fitur minta dihubungi dan statistik mati. */
@@ -2261,6 +2261,12 @@ addEventListener(
    ===================================================================== */
 const pw =
   '<div class="pw">Dilayani oleh <b>Superstars Community</b></div>';
+/* Link ke artikel Bedah Asuransi (cekproteksi.vercel.app/artikel). Hanya tampil di link agen utama,
+   karena tombol tes di halaman artikel kembali ke agen utama (link agen lain tidak ikut terbawa). */
+const ART = () =>
+  AG === AGENTS[UTAMA]
+    ? '<p class="foot" style="text-align:center;margin-top:14px;opacity:1;font-size:13px"><a href="/artikel/" style="color:var(--a);font-weight:600">Baca artikel Bedah Asuransi</a></p>'
+    : '';
 const FTL =
   '<p class="foot" style="text-align:center">Hasil tes bersifat edukatif, sebagai gambaran awal kondisi keuangan berdasarkan jawaban Anda. Bukan nasihat keuangan, dan tidak ada kewajiban apa pun setelah mengisinya. Tes ini disusun secara mandiri sebagai alat bantu edukasi, bukan materi resmi perusahaan asuransi mana pun. Jumlah kunjungan dan kelompok usia dihitung secara anonim, tanpa data pribadi.</p>';
 const FT =
@@ -2365,7 +2371,7 @@ function hero(q) {
   S.go = 0;
   $('#nxb').innerHTML = '';
   if (!q) setH('');
-  m.innerHTML = `<div class="hero stp"><div class="eb">Pre-konsultasi gratis</div><h1>Seberapa <em>siap</em> finansial Anda?</h1><p class="mut" style="font-size:15px">Jawab beberapa pertanyaan singkat, lalu lihat apakah dana darurat, asuransi, dana pensiun, dan dana pendidikan anak Anda sudah sesuai kebutuhan atau belum.</p><button class="btn" id="go">Cek kesiapan saya</button><div class="chips"><span><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M8 4.6V8l2.3 1.5"/></svg>3 menit</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8.6 2.2h5.2v5.2l-6.4 6.4-5.2-5.2z"/><circle cx="11" cy="5" r=".9"/></svg>Gratis</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.2" y="7" width="9.6" height="6.8" rx="1.6"/><path d="M5.4 7V5.2a2.6 2.6 0 0 1 5.2 0V7"/></svg>${LEAD_URL ? 'Data hanya dikirim dengan izin Anda' : 'Data tidak dikumpulkan'}</span></div>${MINI}</div>${pw}${FTL}<p class="foot" style="text-align:center;opacity:.6;margin-top:4px">${VER}</p>`;
+  m.innerHTML = `<div class="hero stp"><div class="eb">Pre-konsultasi gratis</div><h1>Seberapa <em>siap</em> finansial Anda?</h1><p class="mut" style="font-size:15px">Jawab beberapa pertanyaan singkat, lalu lihat apakah dana darurat, asuransi, dana pensiun, dan dana pendidikan anak Anda sudah sesuai kebutuhan atau belum.</p><button class="btn" id="go">Cek kesiapan saya</button><div class="chips"><span><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M8 4.6V8l2.3 1.5"/></svg>3 menit</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8.6 2.2h5.2v5.2l-6.4 6.4-5.2-5.2z"/><circle cx="11" cy="5" r=".9"/></svg>Gratis</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.2" y="7" width="9.6" height="6.8" rx="1.6"/><path d="M5.4 7V5.2a2.6 2.6 0 0 1 5.2 0V7"/></svg>${LEAD_URL ? 'Data hanya dikirim dengan izin Anda' : 'Data tidak dikumpulkan'}</span></div>${MINI}</div>${pw}${ART()}${FTL}<p class="foot" style="text-align:center;opacity:.6;margin-top:4px">${VER}</p>`;
   $('#go').onclick = () => {
     S.go = 1;
     S.i = 0;
