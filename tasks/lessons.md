@@ -20,6 +20,9 @@
 - Link ke tes hanya sesekali (sekitar 1 dari 4 post), dan muncul sebagai alat bantu refleksi, bukan ajakan jualan.
 - Jangan mengarang pengalaman pribadi Adrian. Pakai bahan dari dia, atau tandai jelas sebagai draf yang perlu dia sesuaikan.
 
+- Kata-kata dari Adrian itu brief, bukan naskah. Tulis ulang jadi copy yang kuat: buka dengan insight atau hook yang relatable, sesingkat mungkin (story dibaca 2-3 detik), baru kabar atau ajakan.
+- Visual Mengapa: ikuti branding mengapa.me (latar #f0f0ee, Plus Jakarta Sans dari repo mengapa-tes/api/_fonts, kotak pastel temperamen, logo asli). Cek kelengkapan isi (semua tes), area aman story, dan baris yatim sebelum dikirim.
+
 ## Alur artikel mingguan
 - Draf dikirim sebagai pull request, bukan langsung ke main. Adrian yang merge.
 - Satu artikel = satu pertanyaan yang benar-benar dicari orang. Judul menjawab pertanyaan itu.
