@@ -7,7 +7,7 @@
 - `tasks/`, `tools/`, `artikel/_src/` tidak ikut di-deploy (lihat `.vercelignore`).
 
 ## Konten atas nama Adrian (agen aktif Prudential)
-- Gaya: Bahasa Indonesia santai, "gw", observasional, tidak menggurui. Jargon boleh asal dijelaskan.
+- Gaya: Bahasa Indonesia santai, "gw" dan "lu" (juga untuk IG, Threads, dan konten Mengapa; jangan "aku/kamu"), observasional, tidak menggurui. Jargon boleh asal dijelaskan.
 - Tanpa em dash.
 - Tanpa nama produk dan tanpa nama perusahaan asuransi di isi artikel. "Prudential" hanya di kotak identitas penulis (sudah otomatis dari template).
 - Tidak merekomendasikan produk tertentu dan tidak menjelekkan perusahaan lain. Unit link boleh dibahas sebagai edukasi.
