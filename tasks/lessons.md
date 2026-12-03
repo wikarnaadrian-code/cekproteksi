@@ -1,0 +1,24 @@
+# Aturan dan pelajaran (baca sebelum mengerjakan repo ini)
+
+## Repo
+- `index.html` = Tes Kesiapan Finansial (produksi). Jangan diubah tanpa persetujuan Adrian. Setiap perubahan wajib menaikkan `const VER`.
+- Artikel ditulis di `artikel/_src/<slug>.md`, lalu `python3 tools/build.py` membuat `artikel/<slug>/index.html`, `artikel/index.html`, `sitemap.xml`, `robots.txt`. Jangan mengedit HTML hasil build secara manual.
+- `tools/build.py --check` menjalankan cek aturan konten. Build gagal kalau ada pelanggaran.
+- `tasks/`, `tools/`, `artikel/_src/` tidak ikut di-deploy (lihat `.vercelignore`).
+
+## Konten atas nama Adrian (agen aktif Prudential)
+- Gaya: Bahasa Indonesia santai, "gw", observasional, tidak menggurui. Jargon boleh asal dijelaskan.
+- Tanpa em dash.
+- Tanpa nama produk dan tanpa nama perusahaan asuransi di isi artikel. "Prudential" hanya di kotak identitas penulis (sudah otomatis dari template).
+- Tidak merekomendasikan produk tertentu dan tidak menjelekkan perusahaan lain. Unit link boleh dibahas sebagai edukasi.
+- Jangan pakai kata "sungkan".
+- Klaim sosial ("banyak yang kaget") jangan dipakai sebelum benar-benar terjadi.
+- Angka dan aturan (OJK, BPJS, statistik) harus dicek ke sumber terbaru sebelum ditulis, sebut sumbernya di artikel.
+
+## Alur artikel mingguan
+- Draf dikirim sebagai pull request, bukan langsung ke main. Adrian yang merge.
+- Satu artikel = satu pertanyaan yang benar-benar dicari orang. Judul menjawab pertanyaan itu.
+- Setiap artikel diakhiri kotak ajakan ke tes (otomatis). Tambah `[[cta]]` di tengah kalau artikelnya panjang.
+
+## Pelajaran dari koreksi
+- (kosong, isi setiap kali Adrian mengoreksi)
